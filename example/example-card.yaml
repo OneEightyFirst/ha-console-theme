@@ -1,0 +1,17 @@
+# Example config for the starter card. Replace the entity ids with your own.
+# Works best in a view with `type: panel` (the faceplate fills the page) but also sits fine in a normal view.
+type: custom:ha-console-starter-card
+title: Living room · 01
+base: /local/ha-console/       # where you copied the ha-console folder
+scenes:                        # round buttons in the dark well; scene.*, script.* or anything with toggle
+  - { entity: scene.default, name: Default, icon: bulb }
+  - { entity: scene.bright, name: Bright, icon: sun }
+  - { entity: scene.dim, name: Dim, icon: half }
+  - { entity: scene.morning, name: Good morning, icon: sunrise }
+  - { entity: scene.goodnight, name: Goodnight, icon: moon }
+lights:                        # one strip per light or light group: brightness + warmth faders
+  - { entity: light.living_room, name: Living }
+  - { entity: light.kitchen, name: Kitchen }
+switches:                      # slide switches; any entity that supports homeassistant.toggle
+  - { entity: switch.desk_lamp, name: Desk lamp }
+  - { entity: switch.printer, name: Printer }

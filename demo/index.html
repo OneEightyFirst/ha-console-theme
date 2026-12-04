@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HA Console: component sheet</title>
+<link rel="stylesheet" href="../ha-console/ha-console.css">
+<style>
+  /* page-only helpers for this demo */
+  html, body { margin: 0; }
+  .row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .swrow { display: flex; align-items: center; gap: 14px; min-height: 52px; }
+  .swname { flex: 1; min-width: 0; font-size: 14px; font-weight: 600; color: #33312d; text-shadow: 0 1px 0 rgba(255,255,255,.45); }
+  .note { font-size: 13px; line-height: 1.5; color: #45413c; max-width: 64ch; margin: 0; }
+  code { font-family: 'JetBrains Mono', monospace; font-size: 12px; }
+  .labels5 { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; margin-top: -2px; }
+  .labels5 .silk { font-size: 9px; line-height: 1.35; text-align: center; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(98px, 1fr)); gap: 8px; padding: 12px; }
+  .tile svg { width: 22px; height: 22px; }
+  .tile span { font-size: 11px; font-weight: 700; }
+  .readout { padding: 10px 14px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .rooms { display: flex; justify-content: space-around; gap: 10px; }
+</style>
+</head>
+<body class="plate hc-page">
+<div class="hc-wrap">
+
+  <section class="etch panel">
+    <div class="phead">
+      <span class="ptitle">HA Console · component sheet</span>
+      <span class="silk soft">Physical in · digital out</span>
+    </div>
+    <div class="seam"></div>
+    <p class="note">Everything you can press, flip or drag is molded plastic on the faceplate. Everything that reports a value sits on black glass.
+      This page is plain HTML using <code>ha-console/ha-console.css</code>. Open it in any browser; view the source to copy the markup.</p>
+  </section>
+
+  <div class="hc-cols">
+    <div class="hc-col a">
+
+      <!-- Quick controls: rocker + round scene buttons -->
+      <section class="etch panel">
+        <div class="phead">
+          <span style="display:flex;align-items:flex-start;gap:10px"><span class="bracket" aria-hidden="true"></span><span class="ptitle" style="margin-top:4px">Quick controls · 01</span></span>
+          <span class="silk soft">Press to run</span>
+        </div>
+        <div style="display:flex;align-items:center;padding:4px 0 2px">
+          <span class="silk" style="white-space:nowrap;padding-right:10px">All lights</span>
+          <div style="flex:1;min-width:16px;height:0;border-top:1px solid rgba(58,55,50,.55);box-shadow:0 1px 0 rgba(255,255,255,.5);margin-right:12px" aria-hidden="true"></div>
+          <div class="rbezel" data-rocker>
+            <button class="rock l on" aria-pressed="true">ON</button><button class="rock r" aria-pressed="false">OFF</button>
+          </div>
+        </div>
+        <div class="darkwell">
+          <button class="rbtn" aria-label="Default"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z" fill="none" stroke="#3a3833" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button class="rbtn" aria-label="Bright"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" fill="none" stroke="#3a3833" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button class="rbtn" aria-label="Dim"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6a6 6 0 1 1 0 12 6 6 0 0 1 0-12z" fill="none" stroke="#3a3833" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 6a6 6 0 0 0 0 12z" fill="#3a3833"/></svg></button>
+          <button class="rbtn" aria-label="Good morning"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16h18M7 16a5 5 0 0 1 10 0M12 5v3M5.6 9.6l1.4 1.4M18.4 9.6L17 11M9 20l3-2 3 2" fill="none" stroke="#3a3833" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button class="rbtn" aria-label="Goodnight"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14.5A7.5 7.5 0 1 1 9.5 5a6 6 0 0 0 9.5 9.5z" fill="none" stroke="#3a3833" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 2.5l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7z" fill="#3a3833"/></svg></button>
+        </div>
+        <div class="labels5"><span class="silk">Default</span><span class="silk">Bright</span><span class="silk">Dim</span><span class="silk">Good morning</span><span class="silk">Goodnight</span></div>
+      </section>
+
+      <!-- Rooms: readout on glass + vertical faders with lamp lenses -->
+      <section class="etch panel">
+        <div class="phead"><span class="ptitle">Rooms · 02</span><span class="silk soft">Drag a fader</span></div>
+        <div class="seam"></div>
+        <div class="screen readout" id="readout"></div>
+        <div class="rooms" id="rooms"></div>
+      </section>
+
+      <!-- Switches -->
+      <section class="etch panel">
+        <div class="phead"><span class="ptitle">Switches · 03</span><span class="silk soft" id="swcount"></span></div>
+        <div class="seam"></div>
+        <span class="silk soft" style="padding:4px 0 0">Plugs</span>
+        <div id="switches"></div>
+      </section>
+    </div>
+
+    <div class="hc-col b">
+      <!-- Keys, wells, record -->
+      <section class="etch panel">
+        <div class="phead"><span class="ptitle">Keys · 04</span><span class="silk soft">Momentary or latched</span></div>
+        <div class="seam"></div>
+        <div class="row">
+          <button class="key">Run</button>
+          <button class="key on" data-latch><span class="led sm on" aria-hidden="true"></span>Latched</button>
+          <button class="key" data-latch><span class="led sm" aria-hidden="true"></span>Arm</button>
+        </div>
+        <div class="row">
+          <span class="silk">Fan</span>
+          <div class="well" data-group>
+            <button class="key on">Off</button><button class="key">1</button><button class="key">2</button><button class="key">3</button>
+          </div>
+        </div>
+        <div class="row">
+          <span class="silk">Range</span>
+          <div class="well"><button class="key" aria-label="Lower">−</button><button class="key" aria-label="Raise">+</button></div>
+          <span style="flex:1"></span>
+          <span class="silk soft">Rec</span><button class="rec" data-latch aria-label="Record"></button>
+        </div>
+        <div class="row">
+          <span class="silk">Indicators</span>
+          <span class="led"></span><span class="led on"></span><span class="led on blink"></span>
+          <span class="silk soft">off · lit · blink</span>
+        </div>
+        <div class="grille" aria-hidden="true"></div>
+        <div>
+          <label class="silk soft" for="hfader">Horizontal fader · target</label>
+          <input id="hfader" class="fader" type="range" min="30" max="70" value="45">
+        </div>
+      </section>
+
+      <!-- Glass readouts -->
+      <section class="etch panel">
+        <div class="phead"><span class="ptitle">Glass · 05</span><span class="silk soft">Values only</span></div>
+        <div class="seam"></div>
+        <div class="screen" style="padding:14px;display:flex;flex-direction:column;gap:12px">
+          <div style="display:flex;align-items:center;gap:14px">
+            <svg width="52" height="40" viewBox="0 0 52 40" aria-hidden="true"><circle cx="34" cy="13" r="8" fill="none" stroke="#ff6a2b" stroke-width="2"/><path d="M12 34h26a8 8 0 0 0 0-16 11 11 0 0 0-21-2A9 9 0 0 0 12 34z" fill="#0b0b0b" stroke="#ece9e2" stroke-width="2"/></svg>
+            <div style="flex:1"><div class="lcd-value">PARTLY CLOUDY</div><div class="lcd-label" style="margin-top:6px">HI 66° · LO 59°</div></div>
+            <div class="lcd-box">65°</div>
+          </div>
+          <div class="lcd-rule"></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="lcd-tag">HEAT</span><span class="lcd-tag solid">IDLE</span><span class="lcd-tag signal">ALERT</span><span class="lcd-tag signal solid">ARMED</span></div>
+          <div>
+            <div style="display:flex;justify-content:space-between"><span class="lcd-label">Storage</span><span class="lcd-label">62% used</span></div>
+            <div class="segs" style="margin-top:6px" id="segs"></div>
+          </div>
+          <div>
+            <span class="lcd-label">CPU</span>
+            <svg viewBox="0 0 200 40" preserveAspectRatio="none" style="width:100%;height:48px;display:block;margin-top:4px" aria-hidden="true">
+              <line class="trace-limit" x1="0" y1="10" x2="200" y2="10"/>
+              <polyline class="trace" points="0,32 20,30 40,31 60,24 80,26 100,18 120,22 140,14 160,20 180,17 200,21"/>
+            </svg>
+          </div>
+          <div style="display:flex;justify-content:space-between"><span class="lcd-label">Drive temp</span><span class="hot-text">124°F</span></div>
+        </div>
+        <div class="screen tiles">
+          <a class="tile up" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 5v14M16 5v14M4 9h4M4 15h4M16 9h4M16 15h4"/></svg><span>Movies</span></a>
+          <a class="tile up" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h10"/></svg><span>Books</span></a>
+          <a class="tile up" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12M6 15a3 3 0 1 1 0 6 3 3 0 0 1 0-6zM16 13a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/></svg><span>Music</span></a>
+          <a class="tile down" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v12H3zM8 22h8M9 3l3 4 3-4"/></svg><span>TV</span></a>
+          <a class="tile up" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l8-4 8 4v8l-8 4-8-4zM4 8l8 4 8-4M12 12v8"/></svg><span>Downloads</span></a>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<script>
+/* Demo-only behaviour. The same patterns are used in example/ha-console-starter-card.js. */
+const hx = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+const mixc = (a, b, t) => { const x = hx(a), y = hx(b); return [0, 1, 2].map((i) => Math.round(x[i] + (y[i] - x[i]) * t)); };
+const RING = '0 0 0 2px #afaba3, 0 0 0 3px rgba(58,55,50,.4)';
+// lamp lens above a brightness fader: dark when off, warm white glow as it rises
+const briLamp = (v) => { const t = v / 100, c = mixc('#4a4741', '#fff2d2', t), core = t > 0.04 ? '#ffffff' : '#6a675f';
+  return `background:radial-gradient(circle at 35% 30%,${core},rgb(${c}) 55%);box-shadow:${RING},0 0 ${Math.round(4 + 12 * t)}px ${Math.round(4 * t)}px rgba(255,240,205,${(0.95 * t).toFixed(2)})`; };
+// lamp lens above a warmth fader: cool white to warm amber
+const warmLamp = (v) => { const c = mixc('#eef3ff', '#ff9a3c', v / 100);
+  return `background:radial-gradient(circle at 35% 30%,#ffffff,rgb(${c}) 55%);box-shadow:${RING},0 0 12px 3px rgba(${c},.8)`; };
+
+const rooms = [{ name: 'Living', bri: 60, warm: 70 }, { name: 'Kitchen', bri: 85, warm: 40 }, { name: 'Office', bri: 0, warm: 50 }];
+const chan = (i, kind, v) => `<div class="chan"><span class="lens" data-lens="${i}:${kind}" style="${kind === 'bri' ? briLamp(v) : warmLamp(v)}"></span>
+  <div class="vf drag"><input class="fader" type="range" min="0" max="100" value="${v}" data-room="${i}" data-kind="${kind}" aria-label="${rooms[i].name} ${kind === 'bri' ? 'brightness' : 'warmth'}"></div>
+  <span class="silk soft" style="font-size:9px">${kind === 'bri' ? 'Bri' : 'Wrm'}</span></div>`;
+document.getElementById('rooms').innerHTML = rooms.map((r, i) =>
+  `<div class="strip"><span class="silk">${r.name}</span><div style="display:flex;gap:4px">${chan(i, 'bri', r.bri)}${chan(i, 'warm', r.warm)}</div></div>`).join('');
+const drawReadout = () => { document.getElementById('readout').innerHTML = rooms.map((r) =>
+  `<div><div class="lcd-label">${r.name}</div><div class="lcd-value" style="margin-top:6px">${r.bri ? r.bri + '%' : 'OFF'}</div><div class="lcd-label" style="margin-top:6px">WRM ${r.warm}%</div></div>`).join(''); };
+drawReadout();
+
+// Vertical faders: the rotated <input> only shows the level. The .vf box handles the drag itself, so the page
+// doesn't scroll and the pointer stays captured even past the ends. 0-100 from the pointer's height, with a small
+// margin at each end so off/full are easy to hit. A real card sends the value to Home Assistant on release.
+document.querySelectorAll('.vf.drag').forEach((vf) => {
+  const f = vf.querySelector('.fader'); let active = false;
+  const set = (e) => {
+    const r = vf.getBoundingClientRect(), pad = Math.min(12, r.height * 0.1);
+    const v = Math.max(0, Math.min(100, Math.round((r.bottom - pad - e.clientY) / (r.height - 2 * pad) * 100)));
+    if (+f.value !== v) { f.value = v; preview(f); }
+  };
+  vf.addEventListener('pointerdown', (e) => { e.preventDefault(); active = true; try { vf.setPointerCapture(e.pointerId); } catch (x) {} set(e); });
+  vf.addEventListener('pointermove', (e) => { if (active) set(e); });
+  const end = () => { if (active) { active = false; /* send to Home Assistant here */ } };
+  vf.addEventListener('pointerup', end); vf.addEventListener('pointercancel', end);
+  f.addEventListener('input', () => preview(f)); // keyboard arrows still work on the input
+});
+function preview(f) {
+  const i = +f.dataset.room, kind = f.dataset.kind, v = +f.value;
+  rooms[i][kind] = v;
+  document.querySelector(`[data-lens="${i}:${kind}"]`).setAttribute('style', kind === 'bri' ? briLamp(v) : warmLamp(v));
+  drawReadout();
+}
+
+// Switches: the cap slides from left:5px (off) to left:37px (on)
+const sw = [{ name: 'Desk lamp', on: true }, { name: 'Printer', on: false }, { name: 'Fountain', on: false }];
+const drawSwitches = () => {
+  document.getElementById('switches').innerHTML = sw.map((s, i) => `<div class="swrow"><span class="led ${s.on ? 'on' : ''}"></span><span class="swname">${s.name}</span>
+    <span class="silk soft">Off</span><button class="switch" data-sw="${i}" aria-label="${s.name}" aria-pressed="${s.on}"><span class="cap" style="left:${s.on ? 37 : 5}px"></span></button><span class="silk soft">On</span></div>`).join('');
+  document.getElementById('swcount').textContent = `${sw.filter((s) => s.on).length}/${sw.length} on`;
+};
+drawSwitches();
+document.getElementById('switches').addEventListener('click', (e) => { const b = e.target.closest('[data-sw]'); if (!b) return; sw[+b.dataset.sw].on = !sw[+b.dataset.sw].on; drawSwitches(); });
+
+// Rocker: the pressed side latches
+document.querySelectorAll('[data-rocker]').forEach((rk) => rk.addEventListener('click', (e) => {
+  const b = e.target.closest('.rock'); if (!b) return;
+  rk.querySelectorAll('.rock').forEach((x) => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
+}));
+// Latching keys and one-of-many key groups
+document.querySelectorAll('[data-latch]').forEach((k) => k.addEventListener('click', () => { k.classList.toggle('on'); const l = k.querySelector('.led'); if (l) l.classList.toggle('on', k.classList.contains('on')); }));
+document.querySelectorAll('[data-group]').forEach((g) => g.addEventListener('click', (e) => { const b = e.target.closest('.key'); if (b) g.querySelectorAll('.key').forEach((x) => x.classList.toggle('on', x === b)); }));
+
+// Segment bar: lit = round(used/size * count)
+document.getElementById('segs').innerHTML = Array.from({ length: 40 }, (_, i) => `<div class="seg ${i < Math.round(0.62 * 40) ? 'lit' : ''}"></div>`).join('');
+</script>
+</body>
+</html>

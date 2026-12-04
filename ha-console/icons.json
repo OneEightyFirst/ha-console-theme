@@ -1,0 +1,59 @@
+{
+  "_note": "Generic glyphs (not app logos). 24x24 viewBox, stroke-only (fill:none, stroke-width 1.6-1.8, round caps and joins). Where a \"fill\" path is given, fill it with the same color as the stroke. \"weather\" and \"ui\" give their own viewBox.",
+  "glyphs": {
+    "film": "M4 5h16v14H4zM8 5v14M16 5v14M4 9h4M4 15h4M16 9h4M16 15h4",
+    "book": "M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h10",
+    "note": "M9 18V6l10-2v12M6 15a3 3 0 1 1 0 6 3 3 0 0 1 0-6zM16 13a3 3 0 1 1 0 6 3 3 0 0 1 0-6z",
+    "pad": "M6 9h12a4 4 0 0 1 4 4v1a3 3 0 0 1-5 2l-2-2H9l-2 2a3 3 0 0 1-5-2v-1a4 4 0 0 1 4-4zM8 11v4M6 13h4M16 12h.01M18 14h.01",
+    "wave": "M3 12h2M7 8v8M11 5v14M15 9v6M19 7v10",
+    "search": "M10.5 4a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13zM15.5 15.5L20 20",
+    "tv": "M3 7h18v12H3zM8 22h8M9 3l3 4 3-4",
+    "reel": "M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM12 12h.01M12 7.5h.01M12 16.5h.01M7.5 12h.01M16.5 12h.01",
+    "radar": "M12 12l7-7M12 3a9 9 0 1 0 9 9M12 7a5 5 0 1 0 5 5",
+    "down": "M12 4v11M7 10l5 5 5-5M5 20h14",
+    "box": "M4 8l8-4 8 4v8l-8 4-8-4zM4 8l8 4 8-4M12 12v8",
+    "shelf": "M5 4v16M10 4v16M14 6l4 14M3 20h18",
+    "swap": "M4 8h13l-3-3M20 16H7l3 3"
+  },
+  "scene": {
+    "bulb": {
+      "d": "M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z",
+      "fill": ""
+    },
+    "sun": {
+      "d": "M12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4",
+      "fill": ""
+    },
+    "half": {
+      "d": "M12 6a6 6 0 1 1 0 12 6 6 0 0 1 0-12z",
+      "fill": "M12 6a6 6 0 0 0 0 12z"
+    },
+    "sunrise": {
+      "d": "M3 16h18M7 16a5 5 0 0 1 10 0M12 5v3M5.6 9.6l1.4 1.4M18.4 9.6L17 11M9 20l3-2 3 2",
+      "fill": ""
+    },
+    "moon": {
+      "d": "M19 14.5A7.5 7.5 0 1 1 9.5 5a6 6 0 0 0 9.5 9.5z",
+      "fill": "M18 2.5l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7z"
+    }
+  },
+  "weather": {
+    "_viewBox": "0 0 52 40",
+    "cloud": "M12 34h26a8 8 0 0 0 0-16 11 11 0 0 0-21-2A9 9 0 0 0 12 34z",
+    "sun": {
+      "circle": {
+        "cx": 34,
+        "cy": 13,
+        "r": 8
+      },
+      "stroke": "var(--hc-signal)"
+    }
+  },
+  "ui": {
+    "_viewBox": "0 0 16 16",
+    "minus": "M3 8h10",
+    "plus": "M3 8h10M8 3v10",
+    "chevron_left": "M10 4l-4 4 4 4",
+    "chevron_right": "M6 4l4 4-4 4"
+  }
+}
