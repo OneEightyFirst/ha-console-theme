@@ -187,4 +187,4 @@ ha-card{background:none;box-shadow:none;border:0;border-radius:0}
 
 customElements.define('ha-console-starter-card', HaConsoleStarterCard);
 window.customCards = window.customCards || [];
-window.customCards.push({ type: 'ha-console-starter-card', name: 'HA Console starter', description: 'Example card using the HA Console style' });
+window.customCards.push({ type: 'ha-console-starter-card', name: 'Home Assistant Console starter', description: 'Example card using the Home Assistant Console style' });

@@ -1,4 +1,4 @@
-# HA Console style guide
+# Home Assistant Console style guide
 
 How the style works, what each class is for, and how to use it in a Home Assistant card. If you just want to see it, open `demo/index.html` in a browser.
 

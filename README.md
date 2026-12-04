@@ -1,4 +1,4 @@
-# HA Console theme
+# Home Assistant Console theme
 
 A hardware-console look for Home Assistant dashboards: molded grey plastic for everything you press, flip or drag, and black glass for everything that reports a value.
 
@@ -31,12 +31,6 @@ Standard dashboard cards can't take this look, because they don't have wells, ca
 ![Starter card](docs/screenshots/starter-card.jpg)
 
 From there, build your own panels the same way. The guide has the full component list, and the demo page source has ready-to-copy markup.
-
-## About
-
-This started as my own dashboard. I wanted Home Assistant to feel like a piece of hardware instead of a stack of cards. The design, the "physical in, digital out" rule and the small refinements are mine: where the light falls, how deep the wells sit, the ridges on the switch caps. Most of those came from looking at it on my phone and deciding something still felt off.
-
-I built it with [Claude Code](https://claude.com/claude-code), Anthropic's AI coding tool. Claude wrote most of the CSS and JavaScript and turned my notes, screenshots and reference photos into working controls. I'd describe what I wanted, it would build it, and we'd go back and forth until it looked right.
 
 ## License
 
